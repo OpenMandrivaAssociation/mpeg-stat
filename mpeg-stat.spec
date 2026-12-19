@@ -4,7 +4,7 @@
 Summary:	MPEG-1 video analyser
 Name:		mpeg-stat
 Version:	2.2b
-Release:	4
+Release:	5
 License:	BSD
 Group:		Video
 Url:		https://bmrc.berkeley.edu/research/mpeg/
